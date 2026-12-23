@@ -17,12 +17,12 @@ ai-agents-shop/
 │   ├── rules.md
 │   └── courses.md
 ├── agent/
-│   ├── tools.py          # инструменты и правила в коде
-│   └── agent.py          # свой agent loop
+│   ├── tools.py # инструменты и правила в коде
+│   └── agent.py # свой agent loop
 ├── eval/
-│   ├── cases.json        # 22 кейса
-│   └── runner.py         # прогон ×3, метрики
-└── traces/               # для сохранения логов
+│   ├── cases.json # 22 кейса
+│   └── runner.py # прогон ×3, метрики
+└── traces/ # для сохранения логов
 ```
 
 ## Подготовка
