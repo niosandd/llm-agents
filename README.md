@@ -1,6 +1,6 @@
 # Агент поддержки магазина онлайн-курсов
 
-Проект курса «Разработка ИИ-агентов».
+Проект курса по «Разработка ИИ-агентов».
 
 Агент отвечает покупателям и выполняет действия: находит заказы, показывает статус, проверяет и оформляет возврат, выдаёт сертификат, ищет курсы. Все правила магазина (`rules.md`) реализованы в коде инструментов.
 
@@ -17,12 +17,12 @@ ai-agents-shop/
 │   ├── rules.md
 │   └── courses.md
 ├── agent/
-│   ├── tools.py          # инструменты + правила в коде
+│   ├── tools.py          # инструменты и правила в коде
 │   └── agent.py          # свой agent loop
 ├── eval/
 │   ├── cases.json        # 22 кейса
 │   └── runner.py         # прогон ×3, метрики
-└── traces/               # сюда можно сохранять логи
+└── traces/               # для сохранения логов
 ```
 
 ## Подготовка
@@ -30,8 +30,8 @@ ai-agents-shop/
 ```bash
 cd ai-agents-shop
 python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r requirements.txt    # опционально, проект на stdlib
+source .venv/bin/activate        
+pip install -r requirements.txt    
 
 # Загрузить базу
 python init_db.py
@@ -40,9 +40,9 @@ python init_db.py
 Переменные окружения (по умолчанию уже подставлен локальный эндпоинт курса):
 
 ```bash
-export LLM_BASE_URL="http://77.50.203.6/v1"
-export LLM_API_KEY="b9aab3d7a1246818e3e1cd4260b5c531898e292bf949c11a"
-export LLM_MODEL="qwen3.6-27b"
+export LLM_BASE_URL="http://77.50.203.6/v1" # удалю принятия работы
+export LLM_API_KEY="b9aab3d7a1246818e3e1cd4260b5c531898e292bf949c11a" # удалю принятия работы
+export LLM_MODEL="qwen3.6-27b" # удалю принятия работы
 ```
 
 ## Запуск агента
